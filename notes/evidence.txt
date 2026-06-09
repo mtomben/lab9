@@ -1,0 +1,10 @@
+total 2224
+drwxrwxrwt 1 root    root       4096 Jun  9 10:40 .
+drwxr-xr-x 1 root    root       4096 Jun  9 10:31 ..
+drwxr-xr-x 1 jenkins jenkins    4096 Jun  9 10:31 hsperfdata_jenkins
+drwxr-xr-x 1 root    root       4096 Aug 14  2018 hsperfdata_root
+drwxr-xr-x 2 jenkins jenkins    4096 Jun  9 10:31 jetty-0.0.0.0-8080-war-_-any-6131914672562779781.dir
+drwxr-xr-x 2 jenkins jenkins    4096 Jun  9 10:31 jna--1712433994
+-rw-r--r-- 1 jenkins jenkins       0 Jun  9 10:34 maria_challenge_success
+-rw-r--r-- 1 jenkins jenkins       0 Jun  9 10:40 maria_orion_challenge
+-rw-r--r-- 1 jenkins jenkins 2245752 Jun  9 10:31 winstone3211014522874135377.jar
